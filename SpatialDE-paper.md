@@ -18,7 +18,7 @@
 ### Things to be learned
 * Understand underlying spatial function, such as length scale (expected number of changes in a unit interval)
 * Classify functions by identifying genes as either linear or periodic expression patterns
-* Automatic expression histology (AEH): relates tissue structure and cell-type composition on the basis of the expression patterns of marker genes
+* Automatic expression histology (AEH): a method that groups genes into common spatial patterns (and conversely reveal histological patterns based on gene coexpression)
 ### Usage examples
 * Include: Mouse olfactory bulb, human breast cancer tissue, mouse hippocampus, human osteosarcoma
 * See paper and repository for complete summary
