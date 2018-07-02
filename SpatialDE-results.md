@@ -1,5 +1,5 @@
 ## SpatialDE: Overview of Results Given
-The dataframe and subsequent cvs file that results from running SpatialDE contains around 18 columns of various information. This is information on each column.
+The dataframe and subsequent csv file that results from running SpatialDE contains around 18 columns of various information. This is information on each column.
 ###  Results Columns
 * FSV - fraction of variance explained by spatial variation
 * M - the number of hyperparameters (parameter whose value is set before the learning process begins in machine learning) of a given model (featured in BIC equation)
